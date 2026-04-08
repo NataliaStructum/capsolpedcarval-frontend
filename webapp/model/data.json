@@ -1,0 +1,92 @@
+{
+    "sociedad": [
+        {
+            "id": "1000",
+            "desc": "Carval"
+        },
+        {
+            "id": "1010",
+            "desc": "PHQ"
+        }
+    ],
+    "clasesSolicitud": [
+        {
+            "id": "1",
+            "desc": "Solicitud de pedido"
+        },
+        {
+            "id": "2",
+            "desc": "Solicit.contr.marco"
+        },
+        {
+            "id": "3",
+            "desc": "Solicit.pedido marco"
+        },
+        {
+            "id": "4",
+            "desc": "Solicitud MRP"
+        },
+        {
+            "id": "5",
+            "desc": "Solped de Maquila"
+        }
+    ],
+    "proveedores": [
+        {
+            "id": "1003367",
+            "desc": "SUMIMAS S A S"
+        },
+        {
+            "id": "1001114",
+            "desc": "LAGOBO DISTRIBUCIONES SA"
+        },
+        {
+            "id": "1004489",
+            "desc": "SANTOS ROCHA SANDRA JANNETH SANTOS"
+        },
+        {
+            "id": "1003391",
+            "desc": "BRILLO INSTITUCIONAL S.A.S"
+        }
+    ],
+    "cuentas": [
+        {
+            "id": "5235600013",
+            "desc": "OBSEQUIOS A DEPENDIENTES"
+        },
+        {
+            "id": "5295300001",
+            "desc": "UTILES PAPELERIA Y FOTOCOPIA"
+        },
+        {
+            "id": "5210350001",
+            "desc": "HONORARIOS ASESORIA TECNICA"
+        },
+        {
+            "id": "5235600002",
+            "desc": "MERCADEO GASTOS DE PROMOCION"
+        }
+    ],
+    "cecos": [
+        {
+            "id": "2015261003",
+            "desc": "MERCADEO GENERICOS"
+        },
+        {
+            "id": "2015262001",
+            "desc": "OTC"
+        },
+        {
+            "id": "2015262002",
+            "desc": "MERCADEO BIONUTREC"
+        },
+        {
+            "id": "20151A4101",
+            "desc": "GASTOS COMUNES CEDI"
+        },
+        {
+            "id": "2015310001",
+            "desc": "GERENCIA DE INVESTIG"
+        }
+    ]
+}

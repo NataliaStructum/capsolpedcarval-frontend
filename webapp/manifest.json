@@ -1,0 +1,126 @@
+{
+  "_version": "1.83.0",
+  "sap.app": {
+    "id": "capcarvalfront",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.22.0",
+      "toolsId": "b17fafdc-c858-409a-8ec5-1d3500e04bb8"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/odata/v2/capsolped/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      },
+      "data": {
+        "uri": "model/data.json",
+        "type": "JSON"
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.146.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "capcarvalfront.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      },
+      "data_model": {
+        "type": "sap.ui.model.json.JSONModel",
+        "dataSource": "data"
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "capcarvalfront.view",
+        "async": true,
+        "viewPath": "capcarvalfront.view"
+      },
+      "routes": [
+        {
+          "name": "RouteInicio",
+          "pattern": ":?query:",
+          "target": [
+            "TargetInicio"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetInicio": {
+          "id": "Inicio",
+          "name": "Inicio"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "capcarvalfront.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "capcarvalfront"
+  }
+}
